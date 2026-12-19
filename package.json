@@ -1,0 +1,34 @@
+{
+  "name": "local-wb-endpoint",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.2.1-rc.2 <0.3.0-0"
+  },
+  "dshGo": {
+    "v": 1,
+    "title": { "zh": "酒馆接入", "en": "Tavern endpoint" },
+    "icon": "link",
+    "contributes": {
+      "composer.actions": [
+        { "id": "copy-cn", "label": { "zh": "国内", "en": "CN" }, "icon": "link" },
+        { "id": "copy-global", "label": { "zh": "国际", "en": "Intl" }, "icon": "globe" }
+      ],
+      "panels": [
+        {
+          "id": "status",
+          "title": { "zh": "固定端口代理", "en": "Fixed-port proxy" },
+          "icon": "link",
+          "placement": ["session.tab", "features"]
+        }
+      ]
+    }
+  }
+}
