@@ -14,21 +14,45 @@
   },
   "dshGo": {
     "v": 1,
-    "title": { "zh": "酒馆接入", "en": "Tavern endpoint" },
+    "title": {
+      "zh": "酒馆接入",
+      "en": "Tavern endpoint"
+    },
     "icon": "link",
     "contributes": {
       "composer.actions": [
-        { "id": "copy-cn", "label": { "zh": "国内", "en": "CN" }, "icon": "link" },
-        { "id": "copy-global", "label": { "zh": "国际", "en": "Intl" }, "icon": "globe" }
+        {
+          "id": "copy-cn",
+          "label": {
+            "zh": "国内",
+            "en": "CN"
+          },
+          "icon": "link"
+        },
+        {
+          "id": "copy-global",
+          "label": {
+            "zh": "国际",
+            "en": "Intl"
+          },
+          "icon": "globe"
+        }
       ],
       "panels": [
         {
           "id": "status",
-          "title": { "zh": "固定端口代理", "en": "Fixed-port proxy" },
+          "title": {
+            "zh": "固定端口代理",
+            "en": "Fixed-port proxy"
+          },
           "icon": "link",
-          "placement": ["session.tab", "features"]
+          "placement": [
+            "session.tab",
+            "features"
+          ]
         }
       ]
     }
-  }
+  },
+  "license": "SEE LICENSE IN LICENSE"
 }
