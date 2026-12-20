@@ -1,4 +1,6 @@
 # local-wb-endpoint
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 
 dsh-go 手机 App 插件：给 WorkBuddy（wb）起一个**固定端口的 OpenAI 兼容代理**，让酒馆（SillyTavern）里的 Base URL / Key 只填一次，引擎重启后不用再改。
 
